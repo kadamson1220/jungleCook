@@ -1,0 +1,46 @@
+[
+  {
+    "id": "supreme-pizza",
+    "name": "Supreme Pizza",
+    "description": "Make pizza night super duper out of this world with homemade pizza. This recipe is supreme with vegetables and two types of meat. Yum!",
+    "totalTime": "1 hr 24 min",
+    "servings": "4 servings",
+    "image": "./assets/recipe-pizza.png",
+    "category": "Dinner",
+    "ingredients": ["1/4 batch pizza dough", "2 tablespoons Last-Minute Pizza Sauce", "10 slices pepperoni", "1 cup cooked and crumbled Italian sausage", "2 large mushrooms, sliced", "1/4 bell pepper, sliced", "1 tablespoon sliced black olives", "1 cup shredded mozzarella cheese"],
+    "instructions": ["Preheat the oven to 475°. Spray a pizza pan with nonstick cooking spray or line a baking sheet with parchment paper.", "Flatten the dough into a thin round and place it on the pizza pan.", "Spread pizza sauce over the dough.", "Layer the toppings over the dough in the order listed.", "Bake for 8 to 10 minutes, or until the crust is crisp and the cheese is melted and lightly browned."]
+  },
+  {
+    "id": "classic-burger",
+    "name": "Classic Burger",
+    "description": "Sink your teeth into a delicious restaurant-style burger. Juicy beef, fresh lettuce, tomato, and a toasted bun make this an easy favorite.",
+    "totalTime": "30 min",
+    "servings": "4 servings",
+    "image": "./assets/recipe-burger.png",
+    "category": "Lunch",
+    "ingredients": ["1 lb ground beef", "4 hamburger buns", "4 slices cheddar cheese", "1 tomato, sliced", "4 lettuce leaves", "Salt and pepper"],
+    "instructions": ["Season the beef with salt and pepper, then shape it into four patties.", "Cook the patties in a hot skillet or grill for about 4 minutes per side.", "Add cheese during the last minute of cooking.", "Serve on toasted buns with tomato and lettuce."]
+  },
+  {
+    "id": "chicken-biryani",
+    "name": "Chicken Biryani",
+    "description": "Chicken Biryani is a bold and flavorful Indian dish with tender chicken, fragrant rice, and warm spices. A delicious meal to share.",
+    "totalTime": "1 hr 15 min",
+    "servings": "6 servings",
+    "image": "./assets/recipe-pilaf.png",
+    "category": "Dinner",
+    "ingredients": ["2 cups basmati rice", "1 lb chicken pieces", "1 onion, sliced", "2 tablespoons biryani spice", "3 cups chicken stock", "Fresh cilantro"],
+    "instructions": ["Rinse the rice until the water runs clear.", "Brown the chicken and onion in a large pot.", "Stir in the spices, rice, and chicken stock.", "Cover and simmer until the rice is tender and the chicken is cooked through.", "Top with cilantro and serve warm."]
+  },
+  {
+    "id": "chow-mein",
+    "name": "Ch. Chow Mein",
+    "description": "A great Chow Mein comes down to the sauce. It takes less time than takeout and packs plenty of colorful vegetables and noodles.",
+    "totalTime": "20 min",
+    "servings": "4 servings",
+    "image": "./assets/recipe-chowmein.png",
+    "category": "Lunch",
+    "ingredients": ["8 oz chow mein noodles", "1 tablespoon vegetable oil", "1 bell pepper, sliced", "1 cup shredded cabbage", "1 carrot, sliced", "3 tablespoons soy sauce"],
+    "instructions": ["Cook the noodles according to the package directions.", "Stir-fry the vegetables in a hot pan until just tender.", "Add noodles and soy sauce, then toss everything together.", "Serve hot."]
+  }
+]
