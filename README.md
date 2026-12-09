@@ -71,24 +71,6 @@ Vite writes the static website to `dist/`.
 - `#recipe/{id}` — view a built-in or owned recipe
 - `#edit/{id}` — edit one of your recipes (requires sign-in)
 
-## Deployment
-
-Build the website with `npm run build`, then upload the **contents of `dist/`** to the Jungle Cook folder on Web4. The existing course deployment address is [Jungle Cook on Web4](https://in-info-web4.luddy.indianapolis.iu.edu/~kaadamso/newm315AdvWebDev/JungleCook/dist/#home).
-
-The existing course repository is [kadamson1220/jungleCook on GitHub](https://github.com/kadamson1220/jungleCook). Keep the repository public for the assignment, and do not add `.env` to the commit. The README's Web4 address is the deployment target; replace it if your instructor assigns a different Web4 location.
-
-To update that repository from a computer with GitHub access, clone the repository, copy the updated project files into that checkout (leave out `.env`, `node_modules/`, and `dist/`), then commit and push:
-
-```bash
-git clone https://github.com/kadamson1220/jungleCook.git
-# Copy the updated project files into the cloned jungleCook folder.
-git add .
-git commit -m "Complete Jungle Cook recipe features"
-git push
-```
-
-Upload the built `dist/` contents to the existing Web4 path after running `npm run build`. The deployed site uses Firebase for authentication, Firestore, and image uploads; publish the included rules to the same Firebase project before demonstrating it.
-
 ## Project files
 
 - `src/main.js` — routes, auth actions, Firestore reads/writes, Storage uploads, and user feedback
@@ -97,3 +79,6 @@ Upload the built `dist/` contents to the existing Web4 path after running `npm r
 - `src/data/recipes.json` — local sample recipe data
 - `src/scss/` — shared styling and responsive breakpoints
 - `firestore.rules` and `storage.rules` — owner-only data and image access
+
+Web 4: https://in-info-web4.luddy.indianapolis.iu.edu/~kaadamso/newm315AdvWebDev/jungleCook/#home
+Git:https://github.com/kadamson1220/jungleCook
